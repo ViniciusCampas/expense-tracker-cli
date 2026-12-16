@@ -1,0 +1,23 @@
+Adicionar
+python -m app.main add --description "Lanche" --amount 25.54 --category "Comida"
+python -m app.main add --description "mercado" --amount 157.84 --category "Casa"
+python -m app.main add --description "Luz" --amount 95.08 --category "Casa"
+python -m app.main add --description "Presente" --amount 249.99 --category "Lazer"
+python -m app.main add --description "Carro" --amount 99.99 --category "Lazer"
+
+python -m app.main add --description "Almoço" --amount 30 --category "Alimentação"
+
+Listar
+python -m app.main list
+
+Atualizar
+python -m app.main update --expenseId 1 --amount 35
+
+Excluir
+python -m app.main delete --expenseId 1
+
+Resumo geral
+python -m app.main summary
+
+Resumo mensal
+python -m app.main summary --month 12
