@@ -20,4 +20,3 @@ def load(filepath):
     except FileNotFoundError:
         save(filepath, [])
         return []
-
